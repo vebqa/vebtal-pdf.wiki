@@ -6,6 +6,7 @@
 | close | | |
 | capturePageScreenshot | page=x | path/to/image.png | |
 | extractImages | page=x | path/to/folder | extract all images of the given page |
+| validate | path/to/file | | validate a document against PDF/A-1b|
 | verfiyNumberOfPages | int:expected | | |
 | verifyAuthor | text | | |
 | verifySubjext | text | | |
