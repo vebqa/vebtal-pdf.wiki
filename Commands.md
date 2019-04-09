@@ -10,6 +10,8 @@
 | verfiyNumberOfPages | int:expected | | |
 | verifyAuthor | text | | |
 | verifyCreationDate | yyyy-MM-dd-hh-mm-ss | | checks creation date |
+| verifyFieldEmpty | | |
+| verifyFieldText | | |
 | verifySubjext | text | | |
 | verifyTitle | text | | |
 | verifyText | page=x | | |
