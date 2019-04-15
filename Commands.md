@@ -7,6 +7,7 @@
 | capturePageScreenshot | page=x | path/to/image.png | save a page as *.png file to disk|
 | extractImages | page=x | path/to/folder | extract all images of the given page |
 | showFormFields | | |
+| type | name=partial field name | text |
 | validate | path/to/file | | validate a document against PDF/A-1b|
 | verfiyNumberOfPages | int:expected | | |
 | verifyAuthor | text | | |
