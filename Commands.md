@@ -3,12 +3,12 @@
 | command         | target                            |value                          | description                  | 
 | ----------------|-----------------------------------|-------------------------------|------------------------------|
 | Open            | path/to/documentToTest.pdf        |                               | open a pdf document file     |
-| close | | |
+| close | | | close the document |
 | capturePageScreenshot | page=x | path/to/image.png | save a page as *.png file to disk|
 | extractImages | page=x | path/to/folder | extract all images of the given page |
-| showFormFields | | |
-| storeFieldAction | name=partial field name | |
-| type | name=partial field name | text |
+| showFormFields | | | show available form field with their partial name, complete path and object information |
+| storeFieldAction | name=partial field name | | store the underlaying action script in the given buffer |
+| type | name=partial field name | text | type the text into the given field |
 | validate | path/to/file | | validate a document against PDF/A-1b|
 | verfiyNumberOfPages | int:expected | | |
 | verifyAuthor | text | | |
