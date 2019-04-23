@@ -15,7 +15,7 @@
 | verifyCreationDate | yyyy-MM-dd-hh-mm-ss | | checks creation date |
 | verifyFieldEmpty | name=partial field name | | | verify that a field is empty |
 | verifyFieldText | name=partial field name | text | verify that a field matches the expected text |
-| verifyScriptAvailable | name=partial field name;script=C^F^K^V | | verify that a field has the specified script|
+| verifyFieldScript | name=partial field name;script=C^F^K^V | | verify that a field has the specified script|
 | verifySubjext | text | | |
 | verifyTitle | text | | |
 | verifyText | | text | verify that a document contains a given text |
