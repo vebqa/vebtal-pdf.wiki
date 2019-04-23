@@ -6,7 +6,7 @@
 | close | | | close the document |
 | capturePageScreenshot | page=x | path/to/image.png | save a page as *.png file to disk|
 | extractImages | page=x | path/to/folder | extract all images of the given page |
-| showFormFields | | | show available form field with their partial name, complete path and object information |
+| showFormFields | | | show available form field with their partial name, complete path, object information and available script information (C/F/K/V) |
 | storeFieldAction | name=partial field name | | store the underlaying action script in the given buffer |
 | type | name=partial field name | text | type the text into the given field |
 | validate | path/to/file | | validate a document against PDF/A-1b|
@@ -15,6 +15,7 @@
 | verifyCreationDate | yyyy-MM-dd-hh-mm-ss | | checks creation date |
 | verifyFieldEmpty | name=partial field name | | | verify that a field is empty |
 | verifyFieldText | name=partial field name | text | verify that a field matches the expected text |
+| verifyScriptAvailable | name=partial field name;script=C^F^K^V | | verify that a field has the specified script|
 | verifySubjext | text | | |
 | verifyTitle | text | | |
 | verifyText | | text | verify that a document contains a given text |
