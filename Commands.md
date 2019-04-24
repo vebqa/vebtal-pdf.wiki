@@ -15,10 +15,12 @@
 | verifyCreationDate | yyyy-MM-dd-hh-mm-ss | | checks creation date |
 | verifyFieldEmpty | name=partial field name | | | verify that a field is empty |
 | verifyFieldText | name=partial field name | text | verify that a field matches the expected text |
-| verifyFieldScript | name=partial field name;script=c^f^k^v | | verify that a field has the specified script|
+| verifyFieldScript | name=partial field name;action=c^f^k^v | | verify that a field has the specified script (*)|
 | verifySubjext | text | | |
 | verifyTitle | text | | |
 | verifyText | | text | verify that a document contains a given text |
 | verifyText | page=x | text | verify that a specific page of a document contains a given text |
 | verifyTextByArea | page=x;x=left;y=top;height=n;width=m | text | |
+
+(*) use the following values: calculate, format, keystroke, validate
 
