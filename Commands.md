@@ -13,6 +13,7 @@
 | verfiyNumberOfPages | int | | |
 | verifyAuthor | text | | |
 | verifyCreationDate | yyyy-MM-dd-hh-mm-ss | | checks creation date |
+| verifyFieldActionChecksum | name=partial field name | checksum ssh256 | verify that an underlaying script has the given checksum |
 | verifyFieldEmpty | name=partial field name | | | verify that a field is empty |
 | verifyFieldText | name=partial field name | text | verify that a field matches the expected text |
 | verifyFieldScript | name=partial field name;action=c^f^k^v | | verify that a field has the specified script (*)|
